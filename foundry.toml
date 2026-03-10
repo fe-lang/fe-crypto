@@ -1,0 +1,11 @@
+[profile.default]
+solc = "/usr/bin/solc"
+ffi = true
+
+[profile.default.fuzz]
+runs = 1024
+
+fs_permissions = [
+  { access = "read", path = "./" },
+  { access = "read-write", path = "./out" },
+]
